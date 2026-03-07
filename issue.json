@@ -1,0 +1,4 @@
+{
+  "title": "Guardian enters infinite loop",
+  "body": "When an agent's LLM provider is misconfigured the Guardian loops forever."
+}
